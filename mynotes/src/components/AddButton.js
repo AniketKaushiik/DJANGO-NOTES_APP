@@ -9,7 +9,7 @@ const AddButton = () => {
             <Addicon/>
         </Link>
     </div>
-    <div></div>
+    
   )
 }
 
