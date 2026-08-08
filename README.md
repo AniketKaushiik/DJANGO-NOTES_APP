@@ -1,3 +1,34 @@
+                        #ARCHITECTURE
+                        
+                         Internet
+                            │
+                            │ HTTP :80
+                            ▼
+                  ┌──────────────────┐
+                  │      AWS EC2     │
+                  │                  │
+                  │   ┌──────────┐   │
+                  │   │  Nginx   │   │
+                  │   │  :80     │   │
+                  │   └────┬─────┘   │
+                  │        │         │
+                  │        │ Proxy   │
+                  │        ▼         │
+                  │  ┌────────────┐  │
+                  │  │  Django    │  │
+                  │  │ + Gunicorn │  │
+                  │  │   :8000    │  │
+                  │  └─────┬──────┘  │
+                  │        │         │
+                  │        │ MySQL   │
+                  │        ▼         │
+                  │  ┌────────────┐  │
+                  │  │   MySQL    │  │
+                  │  │   :3306    │  │
+                  │  └────────────┘  │
+                  │                  │
+                  └──────────────────┘
+
 # Simple Notes App for TWS Community
 This is a simple notes app built with React and Django.
 
